@@ -1,6 +1,15 @@
 # FoxVoice - TTS Overlay para League of Legends
 
 FoxVoice es una herramienta de accesibilidad desarrollada en Python que proporciona un overlay in-game de Text-to-Speech (TTS) diseñado para jugadores de League of Legends. Permite introducir texto rápidamente durante la partida y replicar la salida de voz generada tanto en tu audio local como hacia plataformas de comunicación como Discord (mediante enrutamiento por cable virtual).
+---
+
+## 🧰 Prerrequisitos (Muy Importante)
+
+Para que el sistema de enrutamiento de audio hacia Discord funcione correctamente, **es obligatorio** instalar un cable de audio virtual antes de usar el programa:
+1. Descarga e instala el **[VB-Audio Virtual Cable](https://vb-audio.com/Cable/)**.
+2. Una vez instalado, asegúrate de seleccionar `CABLE Output` como tu dispositivo de entrada (micrófono) dentro de las opciones de voz y video de Discord para que tus compañeros puedan escuchar el TTS.
+
+---
 
 ## Características Principales en esta Versión (v1.0.0)
 
